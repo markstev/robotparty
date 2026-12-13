@@ -1,0 +1,1 @@
+"""RobotParty Arena Server package."""

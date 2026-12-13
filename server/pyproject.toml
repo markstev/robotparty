@@ -1,0 +1,28 @@
+[project]
+name = "robotparty-server"
+version = "0.1.0"
+description = "Arena camera capture, FrameStore streaming, and state server for RobotParty"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "opencv-python>=4.10",
+    "numpy>=1.26",
+    "pydantic>=2.9",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+robotparty-server = "robotparty_server.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/robotparty_server"]
