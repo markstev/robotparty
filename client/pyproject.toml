@@ -1,0 +1,8 @@
+[project]
+name = "robotparty-client"
+version = "0.1.0"
+description = "Provisioning and low-latency UDP test scripts for robotparty ESP32"
+requires-python = ">=3.11"
+dependencies = [
+    "pyserial>=3.5",
+]
